@@ -5,3 +5,4 @@
 * Should have an ad hoc method of starting games just using the player numbers, no league, no teams, no
 players.
 * Quite a bit of plays in this game, over 100 plays
+* Need a way to export box score
