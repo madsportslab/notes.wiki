@@ -8,3 +8,6 @@ players.
 * Need a way to export box score
 * Must go mobile, the laptop interface is too complicated
 * Should have the ability to list only current players as opposed to the entire roster, think of football where there are ~80 players on a team.
+* Definitely needs simple training for trackers
+* Having 2 people to cross-check helped with tracking
+* Will be difficult to track additional data like number of dribbles, may require someone to focus on that only
