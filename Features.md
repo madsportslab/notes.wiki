@@ -1,1 +1,2 @@
-* Offline tracking with synchronization
+* Offline tracking
+* Hardware like scoreboards, game clocks
